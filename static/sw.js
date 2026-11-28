@@ -1,4 +1,4 @@
-const CACHE_NAME = 'zoro-security-pwa-v1';
+const CACHE_NAME = 'zoro-security-pwa-v2';
 const APP_SHELL = [
   '/',
   '/manifest.json',

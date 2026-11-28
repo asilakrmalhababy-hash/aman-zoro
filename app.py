@@ -552,6 +552,7 @@ _visit_cooldown = {}
 def pwa_manifest():
     resp = app.send_static_file("manifest.json")
     resp.headers["Content-Type"] = "application/manifest+json; charset=utf-8"
+    resp.headers["Cache-Control"] = "public, max-age=3600"
     return resp
 
 
