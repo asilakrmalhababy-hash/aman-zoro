@@ -1282,17 +1282,8 @@ body.light-theme .zd7-why-trigger {
 body.light-theme .zd7-why-hook { color: #0369A1 !important; }
 body.light-theme .zd7-why-p { color: #334155 !important; }
 body.light-theme .zd7-why-punch { color: #047857 !important; }
-
-/* === v29: Native PWA Feel (No browser pull-to-refresh bounce, no accidental UI selection) === */
+/* === v30: Restore Smooth Vertical Scrolling === */
 html, body {
-  overscroll-behavior-y: none !important;
-  -webkit-touch-callout: none;
-}
-header, .zd7-hero, .zd7-tabs, .zd7-card, .sidebar-drawer, .zoro-footer, button {
-  user-select: none;
-  -webkit-user-select: none;
-}
-input, textarea, .mono-box, .scan-report-box {
-  user-select: text !important;
-  -webkit-user-select: text !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: auto !important;
 }
