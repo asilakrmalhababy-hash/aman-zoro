@@ -409,10 +409,10 @@
       '<div class="zd7-wrap">' +
         '<div class="zd7-hero">' +
           '<div class="zd7-hero-txt">' +
-            '<h1 class="zd7-title">زورو للأمان</h1>' +
-            '<div class="zd7-sub">حماية متكاملة</div>' +
+            '<h1 class="zd7-title"><span dir="ltr" style="display:inline-block;">ZORO</span> للأمان</h1>' +
+            '<div class="zd7-sub">وجهتك للأمان التام</div>' +
           '</div>' +
-          '<div class="zd7-shield" aria-hidden="true"><img src="/static/logo.png?v=1" alt="ZORO SECURITY" class="zd7-hero-logo-img"></div>' +
+          '<div class="zd7-shield" aria-hidden="true"><img src="/static/logo.png?v=2" alt="ZORO SECURITY" class="zd7-hero-logo-img"></div>' +
         '</div>' +
         '<div class="zd7-tabs" id="zd7Tabs"></div>' +
         '<div class="zd7-tab-hint" id="zd7TabHint"></div>' +
